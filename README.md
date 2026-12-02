@@ -100,7 +100,7 @@ wslc image list
 
 Après une modification du `Containerfile` ou d'un des scripts, reconstruire l'image avant de lancer une nouvelle session.
 
-L'image peut être supprimer par :
+L'image peut être supprimée par :
 ```cmd
 wslc rmi preservation-tools:1.0
 ```
@@ -125,9 +125,9 @@ Le répertoire `D:\Rapports` doit être accessible en écriture à l'utilisateur
 La commande suivante monte les deux répertoires hôtes dans le conteneur :
 
 ```bash
-wslc run --rm -it \
-  --mount type=bind,source=D:\Donnees,target=/mnt/input,readonly \
-  --mount type=bind,source=D:\Rapports,target=/mnt/output \
+wslc run --rm -it ^
+  --mount type=bind,source=D:\Donnees,target=/mnt/input,readonly ^
+  --mount type=bind,source=D:\Rapports,target=/mnt/output ^
   preservation-tools:1.0
 ```
 
